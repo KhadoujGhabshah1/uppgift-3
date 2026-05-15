@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /************************************************************
+       * PART 2A
+       ************************************************************/
+      let result = "";
+      for (let i = 1; i <= 10; i++) {
+        if (i == 5) result += "Q";
+        else if (i % 2 == 0) result += "X";
+        else result += "O";
+      }
+      console.log(result);
+      document.write(result + "<br>");
+      /************************************************************
+       * PART 2B
+       ************************************************************/
+      let rand = 0;
+      let res = "";
+      for (let i = 1; i <= 20; i++) {
+        rand = Math.floor(Math.random() * 5) + 1;
+        res += "O";
+        for (let j = 1; j <= rand; j++) res += " ";
+      }
+      console.log(res);
+      document.write(res+"<br>");
+      /************************************************************
+       * PART 2C
+       ************************************************************/
+      let cityNames = ["kiruna", "uppsala", "malmo", "gotenburg", "stockholm"];
+      let newcityName=[]
+      for (let i = 0; i < cityNames.length; i++)
+        { newcityName[i]=cityNames[i].charAt(0).toUpperCase()+cityNames[i].slice(1)
+        for (let j = 0; j < cityNames[i].length; j++)
+       {
+          console.log(cityNames[i][j] );
+        document.write(cityNames[i][j]+"<br>" );
+      
+      }}
+      console.log(newcityName)
+      document.write(newcityName)
+   
+   </script>
+  </body>
+</html>
